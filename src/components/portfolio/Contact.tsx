@@ -28,12 +28,6 @@ export function Contact() {
             <h3 className="text-3xl md:text-4xl font-semibold tracking-tight leading-tight">
               Let's build the next financial intelligence system together.
             </h3>
-            <a
-              href="mailto:haroonchoudhary2322@gmail.com"
-              className="mt-8 inline-flex items-center gap-2 px-5 py-3 rounded-md bg-primary text-primary-foreground font-medium hover:opacity-90 transition shadow-[var(--shadow-glow)]"
-            >
-              Start a conversation <ArrowUpRight className="w-4 h-4" />
-            </a>
           </div>
         </div>
 

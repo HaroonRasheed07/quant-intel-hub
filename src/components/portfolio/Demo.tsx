@@ -35,13 +35,16 @@ export function Demo() {
     >
       <div className="grid md:grid-cols-3 gap-4">
         {demos.map((d, i) => (
-          <motion.div
+          <motion.a
             key={d.t}
+            href="https://github.com/HaroonRasheed07"
+            target="_blank"
+            rel="noreferrer"
             initial={{ opacity: 0, y: 14 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.45, delay: i * 0.08 }}
-            className="glass rounded-xl overflow-hidden group cursor-pointer"
+            className="glass rounded-xl overflow-hidden group cursor-pointer block"
           >
             <div className="h-48 bg-surface relative">
               <Mini kind={d.chart} />
@@ -55,7 +58,7 @@ export function Demo() {
               <div className="font-medium">{d.t}</div>
               <div className="text-sm text-muted-foreground mt-1.5">{d.c}</div>
             </div>
-          </motion.div>
+          </motion.a>
         ))}
       </div>
     </Section>
